@@ -18,3 +18,6 @@ Is your friend no longer on the server or no longer your friend? Use the untrust
 
 * /trustlist
 Trustlist shows you the ammount of players that are currently trusted on your claim and their username.
+
+* /subdivideclaims
+This command allows you to sub divide a claim to allow a player a small plot within your claimed land. Make sure you are standing insde of your claim, make sure you are dividing land inside of your claim and not outside or on the border of the existing claim. If you did this correctly, a border will be created in silver. In order to allow someone access to the claim after creating in, stand inside of the new claim and use /trust (player) to grant access to the divided land.
