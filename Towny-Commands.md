@@ -1,0 +1,1 @@
+In this section, you will be able to find all of the towny's commands and their purpose.
